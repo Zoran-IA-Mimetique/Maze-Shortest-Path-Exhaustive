@@ -1,0 +1,1 @@
+Repo de référence prêt à l’audit : algos adaptés, validation d’entrée, séparation core/I-O/viz, tests, exemples, CI. Complexités et limites expliquées.

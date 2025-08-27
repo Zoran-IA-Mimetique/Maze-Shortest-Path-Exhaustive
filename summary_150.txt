@@ -1,0 +1,1 @@
+BFS/Dijkstra/A* propres, validés, testés, CLI + viz optionnelle. Prêt revue.

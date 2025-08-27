@@ -1,0 +1,1 @@
+Implémentation exhaustive court chemin labyrinthe : BFS (optimal non pondéré), Dijkstra (pondéré), A* (heuristique). Validation robuste, tests, CLI, CI, exemples, viz optionnelle. Documenté et déterministe.
